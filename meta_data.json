@@ -1,0 +1,12 @@
+{
+    "categories": {
+        "0": "utilities",
+        "1": "productivity"
+    },
+    "description": "## Copy to Clipboard Pro\n\nA simple yet powerful plugin that allows users to copy any text, URLs, or dynamic data to the clipboard with visual feedback.\n\n## Features\n- Copy any text to clipboard with one click\n- Visual feedback on successful copy\n- Customizable success message\n- Works with dynamic data from your Bubble database\n- Supports all modern browsers\n- Lightweight and fast\n\n## Properties\n- `text_to_copy`: The text content to be copied\n- `show_feedback`: Show/hide visual feedback on copy\n- `feedback_duration`: How long to show the success message (ms)\n- `success_message`: Custom success message text\n\n## Events\n- `on_copy_success`: Triggered when text is successfully copied\n- `on_copy_error`: Triggered if copying fails\n\n## States\n- `is_copied`: Boolean indicating if text was just copied\n- `copied_text`: The text that was copied\n\n## Usage\n1. Add the element to your page\n2. Set the text_to_copy property\n3. Connect a button/workflow to trigger the copy action\n4. Optionally handle the on_copy_success event",
+    "license": "commercial",
+    "name": "Copy to Clipboard Pro",
+    "plugin_instructions": "## Quick Start\n1. Drag the Copy to Clipboard element onto your page\n2. Set the 'Text to Copy' property with static or dynamic text\n3. Use the 'Copy to Clipboard' action in your workflow\n4. The on_copy_success event will trigger when copying is complete\n\n## Tips\n- Use dynamic data to copy things like referral links, promo codes, etc.\n- Customize the feedback message to match your app's branding"
+}
+
+

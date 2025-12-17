@@ -1,0 +1,128 @@
+{
+    "add_hover_pressed": false,
+    "add_is_visible": true,
+    "can_fit_height": true,
+    "can_fit_width": true,
+    "category": "visual elements",
+    "default_dim": {
+        "height": 50,
+        "width": 200
+    },
+    "display": "Copy to Clipboard",
+    "events": {
+        "AAL": {
+            "caption": "On copy success",
+            "doc": "Triggered when text is successfully copied to clipboard",
+            "name": "on_copy_success"
+        },
+        "AAM": {
+            "caption": "On copy error",
+            "doc": "Triggered if copying to clipboard fails",
+            "name": "on_copy_error"
+        }
+    },
+    "fields": {
+        "AAD": {
+            "caption": "Text to Copy",
+            "doc": "The text content that will be copied to clipboard",
+            "editor": "DynamicValue",
+            "long_text": true,
+            "name": "text_to_copy",
+            "rank": 0,
+            "value": "text"
+        },
+        "AAE": {
+            "caption": "Button Text",
+            "default_val": "Copy",
+            "doc": "Text displayed on the copy button",
+            "editor": "DynamicValue",
+            "name": "button_text",
+            "optional": true,
+            "rank": 1,
+            "value": "text"
+        },
+        "AAF": {
+            "caption": "Success Text",
+            "default_val": "Copied!",
+            "doc": "Text shown after successful copy",
+            "editor": "DynamicValue",
+            "name": "success_text",
+            "optional": true,
+            "rank": 2,
+            "value": "text"
+        },
+        "AAG": {
+            "caption": "Feedback Duration (ms)",
+            "default_val": 2000,
+            "doc": "How long to show the success message in milliseconds",
+            "editor": "DynamicValue",
+            "name": "feedback_duration",
+            "optional": true,
+            "rank": 3,
+            "value": "number"
+        },
+        "AAH": {
+            "caption": "Button Color",
+            "default_val": "rgba(59,130,246,1)",
+            "doc": "Background color of the copy button",
+            "editor": "Color",
+            "in_style": true,
+            "name": "button_color",
+            "optional": true,
+            "rank": 4
+        },
+        "AAI": {
+            "caption": "Text Color",
+            "default_val": "rgba(255,255,255,1)",
+            "doc": "Color of the button text",
+            "editor": "Color",
+            "in_style": true,
+            "name": "text_color",
+            "optional": true,
+            "rank": 5
+        },
+        "AAJ": {
+            "caption": "Success Color",
+            "default_val": "rgba(34,197,94,1)",
+            "doc": "Background color when copy is successful",
+            "editor": "Color",
+            "in_style": true,
+            "name": "success_color",
+            "optional": true,
+            "rank": 6
+        }
+    },
+    "icon": "ion-clipboard",
+    "platform_type": "web",
+    "property_applications": {
+        "Background": true,
+        "Border": true,
+        "BoxShadow": true,
+        "Font": true,
+        "MinWidth": true,
+        "Padding": true,
+        "resizable": true
+    },
+    "states": {
+        "AAK": {
+            "caption": "Is Copied",
+            "doc": "Boolean indicating if text was just copied",
+            "initialization_code": {
+                "fn": "function(properties, context) {\nreturn false;\n}"
+            },
+            "name": "is_copied",
+            "value": "boolean"
+        },
+        "AAL": {
+            "caption": "Copied Text",
+            "doc": "The text that was last copied",
+            "initialization_code": {
+                "fn": "function(properties, context) {\nreturn '';\n}"
+            },
+            "name": "copied_text",
+            "value": "text"
+        }
+    }
+}
+
+
